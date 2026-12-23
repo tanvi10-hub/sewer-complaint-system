@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Admin dashboard | Sewer Complaint System</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+    <strong>Sewer Complaint System: Admin</strong>
+    <span><span id="user-name"></span> <button id="logout" class="secondary">Log out</button></span>
+</header>
+<main>
+    <h2>All complaints</h2>
+    <label>Show
+        <select id="filter">
+            <option value="">All</option>
+            <option value="SUBMITTED">Submitted</option>
+            <option value="IN_PROGRESS">In progress</option>
+            <option value="RESOLVED">Resolved</option>
+        </select>
+    </label>
+    <p id="message" role="status"></p>
+    <div id="complaints"></div>
+</main>
+<script src="js/api.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>
